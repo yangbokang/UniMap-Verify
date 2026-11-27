@@ -1,0 +1,25 @@
+# Experiment outputs & cached features
+/runs/
+/datasets/
+/visual_results_test/
+*.pth
+*.dat
+*.npy
+
+# Release archives
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
