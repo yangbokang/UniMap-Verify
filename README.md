@@ -1,8 +1,9 @@
 # UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.37133-b31b1b.svg)](https://arxiv.org/abs/2611.37133)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-PyTorch implementation for one-class map–image consistency verification on MapCheck-Bench (`inria`, `whu`, and `openmapcd`).
+PyTorch implementation of [UniMap-Verify](https://arxiv.org/abs/2611.37133) for one-class map–image consistency verification on MapCheck-Bench (`inria`, `whu`, and `openmapcd`).
 
 ## Installation
 
