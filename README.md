@@ -1,9 +1,10 @@
 # UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives
 
+[![IEEE TGRS](https://img.shields.io/badge/IEEE%20TGRS-10.1109%2FTGRS.2026.3758887-00629B.svg)](https://ieeexplore.ieee.org/document/11816775)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.37133-b31b1b.svg)](https://arxiv.org/abs/2611.37133)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-PyTorch implementation of [UniMap-Verify](https://arxiv.org/abs/2611.37133) for one-class map–image consistency verification on MapCheck-Bench (`inria`, `whu`, and `openmapcd`).
+PyTorch implementation of [UniMap-Verify](https://ieeexplore.ieee.org/document/11816775) ([arXiv](https://arxiv.org/abs/2611.37133)) for one-class map–image consistency verification on MapCheck-Bench (`inria`, `whu`, and `openmapcd`).
 
 ## Installation
 
@@ -138,6 +139,23 @@ python -m unittest discover -s tests -v
 ├── LICENSE                  # MIT License
 ├── dataset/README.md        # MapCheck-Bench dataset card
 └── tests/                   # Unit and end-to-end smoke tests
+```
+
+## Citation
+
+> Bokang Yang, Lichao Mou, Yuhang Yan, Qingyu Li. UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives. IEEE Transactions on Geoscience and Remote Sensing, 2026. doi: [10.1109/TGRS.2026.3758887](https://ieeexplore.ieee.org/document/11816775).
+
+```bibtex
+@ARTICLE{11816775,
+  author={Yang, Bokang and Mou, Lichao and Yan, Yuhang and Li, Qingyu},
+  journal={IEEE Transactions on Geoscience and Remote Sensing},
+  title={UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives},
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  doi={10.1109/TGRS.2026.3758887}
+}
 ```
 
 ## License
